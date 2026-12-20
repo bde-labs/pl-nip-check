@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pl-nip-check"
+version = "0.1.0"
+description = "Check one saved Polish TIN offline."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["nip", "poland", "tin", "check-digit", "modulus-11", "identifier", "offline"]
+
+[project.scripts]
+pl-nip-check = "pl_nip_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/pl-nip-check"
+Issues = "https://github.com/bde-labs/pl-nip-check/issues"
+
+[tool.setuptools]
+packages = ["pl_nip_check"]
